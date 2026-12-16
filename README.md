@@ -34,6 +34,7 @@ A set of Claude Code skills that help Thai speakers learn English, plus a few ha
 ## เอกสาร / Docs
 
 - [แผนการสอน 8 คาบ](docs/lesson-plan.md) — นำ skill เหล่านี้ไปใช้สอนในห้องเรียน / an 8-lesson teaching plan using these skills
+- [Worksheet และสื่อการสอน](docs/worksheets/README.md) — ใบงานพร้อมเฉลยสำหรับทั้ง 8 คาบ / printable worksheets with answer keys
 
 ## วิธีใช้ / Usage
 
