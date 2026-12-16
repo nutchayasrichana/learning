@@ -41,4 +41,12 @@ To use them in every project, copy them to your user skills folder:
 cp -r .claude/skills/* ~/.claude/skills/
 ```
 
+### อัปเดต skill จาก `~/.claude/skills` / Sync
+
+```bash
+./sync-skills.sh --dry-run   # ดูก่อนว่าจะเปลี่ยนอะไร
+./sync-skills.sh             # คัดลอกจริง
+git add .claude/skills && git commit -m "Sync skills" && git push
+```
+
 `/dollar` and `/usd2thb` fetch live rates from [open.er-api.com](https://open.er-api.com) (no API key needed).

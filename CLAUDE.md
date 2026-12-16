@@ -12,4 +12,4 @@ This repo is a collection of Claude Code skills for Thai speakers learning Engli
 - Explanations for the learner are written in Thai; English examples stay in English.
 - The skill `name` must match its folder name.
 - Keep `allowed-tools` as narrow as possible (e.g. a specific `curl` URL), and never put API keys in a skill.
-- The master copies the user runs day to day live in `~/.claude/skills/`; keep this repo in sync with them.
+- The master copies the user runs day to day live in `~/.claude/skills/`; keep this repo in sync with them by running `./sync-skills.sh` (`--dry-run` to preview). It skips hidden folders and `synced/` (Anthropic's built-in skills) and deletes repo skills removed from `~/.claude/skills`.
