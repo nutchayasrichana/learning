@@ -31,6 +31,10 @@ A set of Claude Code skills that help Thai speakers learn English, plus a few ha
 | `/whatiscap <country>` | เมืองหลวงของประเทศ |
 | `/whatiscurrency <country>` | สกุลเงินของประเทศ |
 
+## เอกสาร / Docs
+
+- [แผนการสอน 8 คาบ](docs/lesson-plan.md) — นำ skill เหล่านี้ไปใช้สอนในห้องเรียน / an 8-lesson teaching plan using these skills
+
 ## วิธีใช้ / Usage
 
 skill อยู่ในโฟลเดอร์ `.claude/skills/` เปิด Claude Code ในโฟลเดอร์นี้แล้วพิมพ์คำสั่งได้เลย
